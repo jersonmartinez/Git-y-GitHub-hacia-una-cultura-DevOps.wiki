@@ -1,3 +1,5 @@
+![Submodulo vs Monorepo](https://d3nykx067fw7ke.cloudfront.net/pages/estudio/articles/52/Mant%C3%A9n-tu-c%C3%B3digo-ordenado-y-escalable-con-subm%C3%B3dulos-y-monorepos.png)
+
 En el mundo del desarrollo de software, una de las decisiones más importantes que debes tomar es cómo organizar tu código y tus recursos. ¿Deberías usar `submódulos` o un `monorepo`? Ambos tienen sus ventajas y desventajas, y la elección adecuada dependerá de las necesidades y características de tu proyecto.
 
 En un lado tenemos los `submódulos`, una característica de Git que permite vincular un repositorio dentro de otro repositorio, permitiendo mantener un control de versiones independiente para cada uno de ellos. Por otro lado, los `monorepos`, una estructura de repositorio donde todo el código de un proyecto o conjunto de proyectos está alojado en un solo repositorio, facilitando la colaboración y la gestión de dependencias.
