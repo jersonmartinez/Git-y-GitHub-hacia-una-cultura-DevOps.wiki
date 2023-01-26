@@ -144,7 +144,7 @@ Es importante mencionar que estas son solo algunos ejemplos, hay muchas otras em
 
 Es difícil proporcionar una lista de empresas específicas que utilizan submódulos, ya que esta característica es parte de Git y es ampliamente utilizada. Por lo tanto, muchas empresas y desarrolladores individuales utilizan submódulos en sus proyectos. Sin embargo, es importante mencionar que el uso de submódulos en una empresa puede variar dependiendo de su estructura, políticas y proyectos específicos.
 
-Cuál elegir: Submódulos o Monorepos
+## Cuál elegir: Submódulos o Monorepos
 
 La elección entre usar submódulos o un monorepo dependerá de las necesidades y características de tu proyecto.
 
@@ -152,7 +152,7 @@ Submódulos son una buena opción cuando tienes varios proyectos independientes 
 
 Por otro lado, un monorepo es una buena opción si tienes un proyecto grande o varios proyectos relacionados que deseas mantener juntos en un solo repositorio. Con un monorepo, todo el código y los recursos están alojados en un solo lugar, lo que facilita la colaboración y la gestión de dependencias. Además, es más fácil de entender y manejar para los desarrolladores, ya que todo el código está en un solo lugar.
 
-Otras soluciones
+## Otras soluciones
 
 Además de los submódulos y monorepos, hay varias otras estrategias y herramientas para organizar y mantener tu código y recursos en un proyecto de software. Algunas de las opciones más comunes son:
 
@@ -166,5 +166,7 @@ Cada una de estas opciones tiene sus propios beneficios y desventajas, y la elec
 
 En conclusión, tanto los submódulos como los monorepos son herramientas útiles para organizar y mantener tu código y recursos en un proyecto de software. Cada una de estas opciones tiene sus propios beneficios y desventajas, y la elección adecuada dependerá de las necesidades y características de tu proyecto.
 
-Parte de la información sobre submódulos fue obtenida del libro “Git y GitHub hacia una cultura DevOps”.# 
+Parte de la información sobre submódulos fue obtenida del libro “Git y GitHub hacia una cultura DevOps”.
+
+Artículo en Crashell: [Mantén tu código ordenado y escalable con submódulos y monorepos](https://www.crashell.com/estudio/manten_tu_codigo_ordenado_y_escalable_con_submodulos_y_monorepos)
 
